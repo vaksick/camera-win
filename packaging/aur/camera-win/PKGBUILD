@@ -12,7 +12,7 @@ depends=('gcc-libs' 'glibc' 'hicolor-icon-theme'
 makedepends=('cmake' 'ninja' 'qt6-tools')
 optdepends=('v4l-utils: inspect camera capabilities')
 source=("$pkgname-$pkgver.tar.gz::$url/archive/v$pkgver.tar.gz")
-sha256sums=('SKIP')
+sha256sums=('c4d224a2808a6915ac7e0069fd85ee6fbfc0fe51f8a2bff8dbe43627b6526b9b')
 
 build() {
   cmake -S "$pkgname-$pkgver" -B build -G Ninja \

@@ -1,0 +1,27 @@
+pkgbase = camera-win-git
+	pkgdesc = Webcam photo and video capture app with a UI modelled on the Windows Camera app (Qt 6, git version)
+	pkgver = 1.0.0.r0.g0000000
+	pkgrel = 1
+	url = https://github.com/vaksick/camera-win
+	arch = x86_64
+	arch = aarch64
+	license = GPL-3.0-or-later
+	makedepends = cmake
+	makedepends = git
+	makedepends = ninja
+	makedepends = qt6-tools
+	depends = gcc-libs
+	depends = glibc
+	depends = hicolor-icon-theme
+	depends = qt6-base
+	depends = qt6-declarative
+	depends = qt6-multimedia
+	depends = qt6-multimedia-ffmpeg
+	depends = qt6-svg
+	optdepends = v4l-utils: inspect camera capabilities
+	provides = camera-win
+	conflicts = camera-win
+	source = git+https://github.com/vaksick/camera-win.git
+	sha256sums = SKIP
+
+pkgname = camera-win-git
