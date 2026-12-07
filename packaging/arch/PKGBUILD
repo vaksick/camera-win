@@ -1,0 +1,29 @@
+# Local packaging for the Camera app. Build from this directory with:
+#   makepkg -si
+# The PKGBUILD lives in packaging/arch/ so makepkg's own src/ and pkg/ folders
+# do not collide with the project's src/ directory.
+
+pkgname=camera-win
+pkgver=1.0.0
+pkgrel=1
+pkgdesc="Webcam photo and video capture app with a Fluent-style Qt Quick UI"
+arch=('x86_64' 'aarch64')
+license=('unknown')
+depends=('qt6-base' 'qt6-declarative' 'qt6-multimedia' 'qt6-multimedia-ffmpeg' 'qt6-svg')
+makedepends=('cmake' 'ninja' 'qt6-tools')
+optdepends=('v4l-utils: inspect camera capabilities')
+source=()
+sha256sums=()
+
+_projectdir="$(realpath "${startdir}/../..")"
+
+build() {
+  cmake -S "${_projectdir}" -B build -G Ninja \
+    -DCMAKE_BUILD_TYPE=Release \
+    -DCMAKE_INSTALL_PREFIX=/usr
+  cmake --build build
+}
+
+package() {
+  DESTDIR="${pkgdir}" cmake --install build
+}

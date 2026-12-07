@@ -1,0 +1,25 @@
+[Desktop Entry]
+Type=Application
+Name=Camera
+Name[uk]=Камера
+Name[de]=Kamera
+Name[pl]=Kamera
+Name[fr]=Caméra
+Name[es]=Cámara
+GenericName=Camera
+GenericName[uk]=Камера
+GenericName[de]=Kamera
+GenericName[pl]=Kamera
+GenericName[fr]=Caméra
+GenericName[es]=Cámara
+Comment=Take photos and record videos with your webcam
+Comment[uk]=Фотографуйте та записуйте відео з вебкамери
+Comment[de]=Fotos aufnehmen und Videos mit der Webcam aufzeichnen
+Comment[pl]=Rób zdjęcia i nagrywaj filmy kamerą internetową
+Comment[fr]=Prenez des photos et enregistrez des vidéos avec votre webcam
+Comment[es]=Toma fotos y graba vídeos con tu cámara web
+Exec=camera-win
+Icon=camera-win
+Terminal=false
+Categories=AudioVideo;Video;Recorder;Qt;
+Keywords=camera;webcam;photo;video;
