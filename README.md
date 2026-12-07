@@ -1,4 +1,4 @@
-# Camera
+# camera-win
 
 A webcam app for Arch Linux built with Qt 6 / QML and CMake. The UI is
 modelled on the Windows 11 *Camera* app (Fluent design): a full-bleed live
@@ -8,6 +8,32 @@ slide-in settings flyout.
 
 All icons are drawn from scratch (`resources/icons/*.svg`); no Microsoft assets
 or fonts are used. The UI font is Inter or Noto Sans, whichever is installed.
+
+## Install
+
+### Prebuilt package (x86_64)
+
+Download the package from the
+[latest release](https://github.com/vaksick/camera-win/releases/latest) and
+install it with pacman (dependencies are pulled in automatically):
+
+```sh
+sudo pacman -U https://github.com/vaksick/camera-win/releases/download/v1.0.0/camera-win-1.0.0-1-x86_64.pkg.tar.zst
+```
+
+Each release also lists the package's SHA-256 checksum.
+
+### Build the package yourself
+
+```sh
+git clone https://github.com/vaksick/camera-win.git
+cd camera-win/packaging/aur/camera-win
+makepkg -si
+```
+
+`packaging/aur/camera-win-git` builds the latest `main` instead. An AUR
+submission is prepared but pending: AUR account registration is temporarily
+closed.
 
 ## Features
 
