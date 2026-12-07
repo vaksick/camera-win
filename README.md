@@ -103,3 +103,7 @@ resources/icons/       self-drawn SVG icons
 resources/*.desktop    desktop entry + app icon
 packaging/arch/        PKGBUILD for local packaging
 ```
+
+## License
+
+GPL-3.0-or-later, see [LICENSE](LICENSE).

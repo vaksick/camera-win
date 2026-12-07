@@ -10,3 +10,7 @@ compile_commands.json
 /packaging/arch/pkg/
 /packaging/arch/*.tar.*
 /.claude/
+/packaging/aur/*/src/
+/packaging/aur/*/pkg/
+/packaging/aur/*/camera-win/
+/packaging/aur/*/*.tar.*

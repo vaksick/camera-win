@@ -1,0 +1,27 @@
+# Maintainer: Viktor Lazarev <vaksick at gmail dot com>
+
+pkgname=camera-win
+pkgver=1.0.0
+pkgrel=1
+pkgdesc="Webcam photo and video capture app with a UI modelled on the Windows Camera app (Qt 6)"
+arch=('x86_64' 'aarch64')
+url="https://github.com/vaksick/camera-win"
+license=('GPL-3.0-or-later')
+depends=('gcc-libs' 'glibc' 'hicolor-icon-theme'
+         'qt6-base' 'qt6-declarative' 'qt6-multimedia' 'qt6-multimedia-ffmpeg' 'qt6-svg')
+makedepends=('cmake' 'ninja' 'qt6-tools')
+optdepends=('v4l-utils: inspect camera capabilities')
+source=("$pkgname-$pkgver.tar.gz::$url/archive/v$pkgver.tar.gz")
+sha256sums=('SKIP')
+
+build() {
+  cmake -S "$pkgname-$pkgver" -B build -G Ninja \
+    -DCMAKE_BUILD_TYPE=None \
+    -DCMAKE_INSTALL_PREFIX=/usr \
+    -Wno-dev
+  cmake --build build
+}
+
+package() {
+  DESTDIR="$pkgdir" cmake --install build
+}
